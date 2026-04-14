@@ -1,0 +1,17 @@
+{
+  "name": "motiondivision/motion",
+  "description": "A modern animation library for React and JavaScript",
+  "stars": 31517,
+  "url": "https://github.com/motiondivision/motion",
+  "homepage": "https://motion.dev",
+  "topics": [
+    "animation",
+    "animation-js",
+    "motion",
+    "react",
+    "reactanimations",
+    "spring"
+  ],
+  "language": "TypeScript",
+  "downloaded_at": "2026-04-14T10:58:21.086Z"
+}

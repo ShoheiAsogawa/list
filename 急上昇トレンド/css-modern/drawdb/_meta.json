@@ -1,0 +1,32 @@
+{
+  "name": "drawdb-io/drawdb",
+  "description": "Free, simple, and intuitive online database diagram editor and SQL generator.",
+  "stars": 37051,
+  "forks": 2982,
+  "url": "https://github.com/drawdb-io/drawdb",
+  "homepage": "https://drawdb.app",
+  "topics": [
+    "database-schema",
+    "diagram-editor",
+    "editor",
+    "erd",
+    "erdiagram",
+    "indexeddb",
+    "javascript",
+    "mariadb",
+    "oracle-database",
+    "oracle-db",
+    "postgresql",
+    "react",
+    "sql",
+    "sql-server",
+    "sqlite",
+    "svg",
+    "tailwindcss"
+  ],
+  "language": "JavaScript",
+  "created_at": "2023-07-16T17:09:20Z",
+  "updated_at": "2026-04-14T09:36:18Z",
+  "quality_score": 175,
+  "downloaded_at": "2026-04-14T11:36:57.597Z"
+}

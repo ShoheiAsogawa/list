@@ -1,0 +1,29 @@
+{
+  "name": "BCG-X-Official/agentkit",
+  "description": "Starter-kit to build constrained agents with Nextjs, FastAPI and Langchain",
+  "stars": 1945,
+  "forks": 269,
+  "url": "https://github.com/BCG-X-Official/agentkit",
+  "homepage": "https://agentkit.infra.x.bcg.com/",
+  "topics": [
+    "fastapi",
+    "full-stack",
+    "genai",
+    "genai-chatbot",
+    "genai-poc",
+    "langchain",
+    "langchain-python",
+    "nextjs",
+    "openai",
+    "react",
+    "starter",
+    "starter-kit",
+    "template",
+    "vercel"
+  ],
+  "language": "TypeScript",
+  "created_at": "2024-01-25T20:38:53Z",
+  "updated_at": "2026-04-14T02:45:36Z",
+  "quality_score": 155,
+  "downloaded_at": "2026-04-14T11:47:37.656Z"
+}

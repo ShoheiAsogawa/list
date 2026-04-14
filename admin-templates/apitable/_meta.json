@@ -1,0 +1,30 @@
+{
+  "name": "apitable/apitable",
+  "description": "🚀🎉📚 APITable, an API-oriented low-code platform for building collaborative apps and better than all other Airtable open-source alternatives. ",
+  "stars": 15307,
+  "url": "https://github.com/apitable/apitable",
+  "homepage": "https://aitable.ai",
+  "topics": [
+    "admin-dashboard",
+    "airtable",
+    "airtable-alternative",
+    "api",
+    "automatic-api",
+    "embed",
+    "hacktoberfest",
+    "internal-tool",
+    "javascript",
+    "low-code",
+    "nestjs",
+    "nextjs",
+    "no-code",
+    "nocodb",
+    "notion",
+    "react",
+    "spreadsheet",
+    "spring",
+    "typescript"
+  ],
+  "language": "TypeScript",
+  "downloaded_at": "2026-04-14T11:16:19.856Z"
+}

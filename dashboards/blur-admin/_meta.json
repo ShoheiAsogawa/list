@@ -1,0 +1,17 @@
+{
+  "name": "akveo/blur-admin",
+  "description": "AngularJS Bootstrap Admin Panel Framework",
+  "stars": 11313,
+  "url": "https://github.com/akveo/blur-admin",
+  "homepage": "http://akveo.github.io/blur-admin/",
+  "topics": [
+    "admin",
+    "admin-dashboard",
+    "admin-template",
+    "admin-theme",
+    "admin-ui",
+    "angularjs"
+  ],
+  "language": "JavaScript",
+  "downloaded_at": "2026-04-14T11:08:15.741Z"
+}

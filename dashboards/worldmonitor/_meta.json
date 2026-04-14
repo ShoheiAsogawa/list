@@ -1,0 +1,20 @@
+{
+  "name": "koala73/worldmonitor",
+  "description": "Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface",
+  "stars": 48208,
+  "url": "https://github.com/koala73/worldmonitor",
+  "homepage": "https://worldmonitor.app",
+  "topics": [
+    "ai",
+    "dashboard",
+    "geopolitics",
+    "monitoring",
+    "news",
+    "opensource",
+    "osint",
+    "palantir",
+    "situation"
+  ],
+  "language": "TypeScript",
+  "downloaded_at": "2026-04-14T11:03:56.612Z"
+}

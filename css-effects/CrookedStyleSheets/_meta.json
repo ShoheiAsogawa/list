@@ -1,0 +1,16 @@
+{
+  "name": "jbtronics/CrookedStyleSheets",
+  "description": "Webpage tracking only using CSS (and no JS)",
+  "stars": 3275,
+  "url": "https://github.com/jbtronics/CrookedStyleSheets",
+  "homepage": null,
+  "topics": [
+    "css",
+    "css-tricks",
+    "html5",
+    "proof-of-concept",
+    "web-tracking"
+  ],
+  "language": "CSS",
+  "downloaded_at": "2026-04-14T11:19:19.140Z"
+}

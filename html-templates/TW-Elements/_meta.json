@@ -1,0 +1,31 @@
+{
+  "name": "mdbootstrap/TW-Elements",
+  "description": "𝙃𝙪𝙜𝙚 collection of Tailwind MIT licensed (free) components, sections and templates 😎",
+  "stars": 13117,
+  "url": "https://github.com/mdbootstrap/TW-Elements",
+  "homepage": "https://tw-elements.com",
+  "topics": [
+    "css",
+    "dashboard-templates",
+    "design-systems",
+    "front-end",
+    "front-end-development",
+    "frontend",
+    "html",
+    "javascript",
+    "material-design",
+    "tailwind",
+    "tailwind-admin",
+    "tailwind-css",
+    "tailwind-react",
+    "tailwind-template",
+    "tailwind-vue",
+    "tailwindcss",
+    "tailwindcss-plugin",
+    "tailwindui",
+    "ui-components",
+    "uikit"
+  ],
+  "language": "JavaScript",
+  "downloaded_at": "2026-04-14T10:42:31.224Z"
+}

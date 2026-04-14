@@ -1,0 +1,31 @@
+{
+  "name": "arthelokyo/astrowind",
+  "description": "⭕️ AstroWind: A free template using Astro 5 and Tailwind CSS. Astro starter theme.",
+  "stars": 5587,
+  "url": "https://github.com/arthelokyo/astrowind",
+  "homepage": "https://astrowind.vercel.app",
+  "topics": [
+    "astro",
+    "astro-blog",
+    "astro-starter",
+    "astro-template",
+    "astro-theme",
+    "astro-themes",
+    "blog",
+    "jamstack",
+    "javascript",
+    "landing-page",
+    "ssg",
+    "static-site",
+    "static-site-generator",
+    "tailwind",
+    "tailwind-css-template",
+    "tailwind-template",
+    "tailwindcss",
+    "template",
+    "theme",
+    "website-template"
+  ],
+  "language": "Astro",
+  "downloaded_at": "2026-04-14T10:44:59.772Z"
+}

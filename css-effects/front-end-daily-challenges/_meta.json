@@ -1,0 +1,26 @@
+{
+  "name": "comehope/front-end-daily-challenges",
+  "description": "As of August 2021, 170+ works have been accomplished, challenge yourself each day! ",
+  "stars": 758,
+  "url": "https://github.com/comehope/front-end-daily-challenges",
+  "homepage": "https://codepen.io/comehope/pens/public/",
+  "topics": [
+    "animation",
+    "button",
+    "css",
+    "css-animation",
+    "css-images",
+    "css-shapes",
+    "css3",
+    "d3",
+    "effect",
+    "gsap",
+    "hover-effects",
+    "html5",
+    "javascript",
+    "layout",
+    "loader"
+  ],
+  "language": "CSS",
+  "downloaded_at": "2026-04-14T11:19:31.170Z"
+}

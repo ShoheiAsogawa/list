@@ -1,0 +1,19 @@
+{
+  "name": "uiverse-io/galaxy",
+  "description": "The largest Open-Source UI Library! Community-made and free to use. Made with either CSS or Tailwind.",
+  "stars": 10389,
+  "forks": 694,
+  "url": "https://github.com/uiverse-io/galaxy",
+  "homepage": "https://Uiverse.io",
+  "topics": [
+    "community",
+    "css",
+    "tailwind",
+    "ui"
+  ],
+  "language": "HTML",
+  "created_at": "2023-10-01T17:22:04Z",
+  "updated_at": "2026-04-14T11:22:39Z",
+  "quality_score": 175,
+  "downloaded_at": "2026-04-14T11:35:47.355Z"
+}

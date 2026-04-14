@@ -1,0 +1,25 @@
+{
+  "name": "gradio-app/gradio",
+  "description": "Build and share delightful machine learning apps, all in Python. 🌟 Star to support our work!",
+  "stars": 42323,
+  "url": "https://github.com/gradio-app/gradio",
+  "homepage": "http://www.gradio.app",
+  "topics": [
+    "data-analysis",
+    "data-science",
+    "data-visualization",
+    "deep-learning",
+    "deploy",
+    "gradio",
+    "gradio-interface",
+    "interface",
+    "machine-learning",
+    "models",
+    "python",
+    "python-notebook",
+    "ui",
+    "ui-components"
+  ],
+  "language": "Python",
+  "downloaded_at": "2026-04-14T10:49:42.781Z"
+}

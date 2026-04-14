@@ -1,0 +1,17 @@
+{
+  "name": "alexfoxy/lax.js",
+  "description": "Simple & lightweight (<4kb gzipped) vanilla JavaScript library to create smooth & beautiful animations when you scroll.",
+  "stars": 10488,
+  "url": "https://github.com/alexfoxy/lax.js",
+  "homepage": "",
+  "topics": [
+    "animation",
+    "css",
+    "effects",
+    "parallax",
+    "scroll",
+    "transitions"
+  ],
+  "language": "JavaScript",
+  "downloaded_at": "2026-04-14T10:58:40.956Z"
+}

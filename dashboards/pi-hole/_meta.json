@@ -1,0 +1,22 @@
+{
+  "name": "pi-hole/pi-hole",
+  "description": "A black hole for Internet advertisements",
+  "stars": 56549,
+  "url": "https://github.com/pi-hole/pi-hole",
+  "homepage": "https://pi-hole.net",
+  "topics": [
+    "ad-blocker",
+    "blocker",
+    "cloud",
+    "dashboard",
+    "dhcp",
+    "dhcp-server",
+    "dns-server",
+    "dnsmasq",
+    "pi-hole",
+    "raspberry-pi",
+    "shell"
+  ],
+  "language": "Shell",
+  "downloaded_at": "2026-04-14T11:03:31.185Z"
+}

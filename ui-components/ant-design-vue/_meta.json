@@ -1,0 +1,26 @@
+{
+  "name": "vueComponent/ant-design-vue",
+  "description": "🌈  An enterprise-class UI components based on Ant Design and Vue. 🐜",
+  "stars": 21446,
+  "url": "https://github.com/vueComponent/ant-design-vue",
+  "homepage": "https://antdv.com/",
+  "topics": [
+    "ant",
+    "ant-design",
+    "antd",
+    "antd-vue",
+    "css",
+    "enterprise",
+    "frontend",
+    "react",
+    "ui",
+    "ui-design",
+    "vue",
+    "vue-antd",
+    "vue-antd-ui",
+    "vue3",
+    "vuecomponent"
+  ],
+  "language": "Vue",
+  "downloaded_at": "2026-04-14T10:53:00.705Z"
+}

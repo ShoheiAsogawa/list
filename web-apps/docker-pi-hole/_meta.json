@@ -1,0 +1,16 @@
+{
+  "name": "pi-hole/docker-pi-hole",
+  "description": "The official Pi-hole Docker image from pi-hole.net",
+  "stars": 10965,
+  "url": "https://github.com/pi-hole/docker-pi-hole",
+  "homepage": "https://pi-hole.net",
+  "topics": [
+    "ad-blocker",
+    "dns",
+    "docker-container",
+    "pi-hole",
+    "web-app"
+  ],
+  "language": "Shell",
+  "downloaded_at": "2026-04-14T11:28:40.668Z"
+}

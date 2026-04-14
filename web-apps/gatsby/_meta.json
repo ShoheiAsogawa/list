@@ -1,0 +1,18 @@
+{
+  "name": "gatsbyjs/gatsby",
+  "description": "React-based framework with performance, scalability, and security built in.",
+  "stars": 55960,
+  "url": "https://github.com/gatsbyjs/gatsby",
+  "homepage": "https://www.gatsbyjs.com",
+  "topics": [
+    "blog",
+    "compiler",
+    "gatsby",
+    "graphql",
+    "react",
+    "static-site-generator",
+    "web-app"
+  ],
+  "language": "JavaScript",
+  "downloaded_at": "2026-04-14T11:21:33.348Z"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "ant-design/ant-design-pro",
+  "description": "👨🏻‍💻👩🏻‍💻 Use Ant Design like a Pro!",
+  "stars": 38072,
+  "url": "https://github.com/ant-design/ant-design-pro",
+  "homepage": "https://pro.ant.design",
+  "topics": [
+    "admin",
+    "ant-design",
+    "antd",
+    "antv",
+    "boilerplate",
+    "dashboard",
+    "enterprise",
+    "react",
+    "umi"
+  ],
+  "language": "TypeScript",
+  "downloaded_at": "2026-04-14T11:07:14.054Z"
+}

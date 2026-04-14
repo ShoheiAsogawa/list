@@ -1,0 +1,18 @@
+{
+  "name": "tailwindlabs/tailwindcss",
+  "description": "A utility-first CSS framework for rapid UI development.",
+  "stars": 94558,
+  "url": "https://github.com/tailwindlabs/tailwindcss",
+  "homepage": "https://tailwindcss.com/",
+  "topics": [
+    "css",
+    "css-framework",
+    "functional-css",
+    "postcss",
+    "responsive",
+    "tailwindcss",
+    "utility-classes"
+  ],
+  "language": "TypeScript",
+  "downloaded_at": "2026-04-14T10:54:00.918Z"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "supermemoryai/supermemory",
+  "description": "Memory engine and app that is extremely fast, scalable. The Memory API for the AI era.",
+  "stars": 21763,
+  "forks": 1997,
+  "url": "https://github.com/supermemoryai/supermemory",
+  "homepage": "https://supermemory.ai/docs",
+  "topics": [
+    "agent-memory",
+    "ai-memory",
+    "cloudflare-kv",
+    "cloudflare-pages",
+    "cloudflare-workers",
+    "drizzle-orm",
+    "memory",
+    "postgres",
+    "remix",
+    "tailwindcss",
+    "typescript",
+    "vite"
+  ],
+  "language": "TypeScript",
+  "created_at": "2024-02-27T20:10:04Z",
+  "updated_at": "2026-04-14T11:33:58Z",
+  "quality_score": 175,
+  "downloaded_at": "2026-04-14T11:37:16.752Z"
+}

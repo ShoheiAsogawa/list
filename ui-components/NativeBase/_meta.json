@@ -1,0 +1,20 @@
+{
+  "name": "GeekyAnts/NativeBase",
+  "description": "Mobile-first, accessible components for React Native & Web to build consistent UI across Android, iOS and Web.",
+  "stars": 20392,
+  "url": "https://github.com/GeekyAnts/NativeBase",
+  "homepage": "https://nativebase.io/",
+  "topics": [
+    "android",
+    "hacktoberfest",
+    "ios",
+    "native-platforms",
+    "nativebase",
+    "nextjs",
+    "react",
+    "react-native",
+    "ui-components"
+  ],
+  "language": "TypeScript",
+  "downloaded_at": "2026-04-14T10:53:15.267Z"
+}

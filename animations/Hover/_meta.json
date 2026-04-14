@@ -1,0 +1,14 @@
+{
+  "name": "IanLunn/Hover",
+  "description": "A collection of CSS3 powered hover effects to be applied to links, buttons, logos, SVG, featured images and so on. Easily apply to your own elements, modify or just use for inspiration. Available in CSS, Sass, and LESS.",
+  "stars": 29403,
+  "url": "https://github.com/IanLunn/Hover",
+  "homepage": "http://ianlunn.github.io/Hover/",
+  "topics": [
+    "css",
+    "css-effects",
+    "sass"
+  ],
+  "language": "SCSS",
+  "downloaded_at": "2026-04-14T10:58:27.775Z"
+}

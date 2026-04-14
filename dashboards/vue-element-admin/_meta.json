@@ -1,0 +1,30 @@
+{
+  "name": "PanJiaChen/vue-element-admin",
+  "description": ":tada: A magical vue admin                                                                https://panjiachen.github.io/vue-element-admin",
+  "stars": 90301,
+  "url": "https://github.com/PanJiaChen/vue-element-admin",
+  "homepage": "",
+  "topics": [
+    "admin",
+    "admin-dashboard",
+    "admin-template",
+    "axios",
+    "dashboard",
+    "desktop",
+    "element",
+    "element-ui",
+    "i18n",
+    "management-system",
+    "mock",
+    "tinymce",
+    "vue",
+    "vue-admin",
+    "vue-cli",
+    "vuex",
+    "webpack",
+    "webpack4",
+    "xlsx"
+  ],
+  "language": "Vue",
+  "downloaded_at": "2026-04-14T10:58:57.956Z"
+}

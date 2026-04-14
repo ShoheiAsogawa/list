@@ -1,0 +1,23 @@
+{
+  "name": "ionic-team/capacitor",
+  "description": "Build cross-platform Native Progressive Web Apps for iOS, Android, and the Web ⚡️",
+  "stars": 15445,
+  "url": "https://github.com/ionic-team/capacitor",
+  "homepage": "https://capacitorjs.com",
+  "topics": [
+    "android",
+    "capacitor",
+    "cordova",
+    "cross-platform",
+    "css",
+    "html",
+    "ionic",
+    "ios",
+    "java",
+    "javascript",
+    "pwa",
+    "swift"
+  ],
+  "language": "TypeScript",
+  "downloaded_at": "2026-04-14T11:27:18.570Z"
+}

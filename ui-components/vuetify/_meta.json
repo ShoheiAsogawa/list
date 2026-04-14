@@ -1,0 +1,30 @@
+{
+  "name": "vuetifyjs/vuetify",
+  "description": "🐉 Vue Component Framework",
+  "stars": 40976,
+  "url": "https://github.com/vuetifyjs/vuetify",
+  "homepage": "https://vuetifyjs.com",
+  "topics": [
+    "javascript",
+    "material",
+    "material-components",
+    "material-design",
+    "material-theme",
+    "semantic",
+    "typescript",
+    "ui",
+    "ui-components",
+    "ui-design",
+    "ui-kit",
+    "ui-library",
+    "vue",
+    "vue-components",
+    "vue-material",
+    "vuejs",
+    "vuejs3",
+    "vuetify",
+    "vuetifyjs"
+  ],
+  "language": "TypeScript",
+  "downloaded_at": "2026-04-14T10:50:09.094Z"
+}

@@ -1,0 +1,31 @@
+{
+  "name": "saadeghi/daisyui",
+  "description": "🌼 🌼 🌼 🌼 🌼  The most popular, free and open-source Tailwind CSS component library",
+  "stars": 40726,
+  "url": "https://github.com/saadeghi/daisyui",
+  "homepage": "https://daisyui.com",
+  "topics": [
+    "component",
+    "component-library",
+    "components",
+    "css",
+    "css-components",
+    "css-framework",
+    "daisyui",
+    "design-system",
+    "design-systems",
+    "front-end",
+    "postcss",
+    "svelte",
+    "tailwind",
+    "tailwind-css",
+    "tailwindcss",
+    "ui-design",
+    "ui-framework",
+    "ui-kit",
+    "ui-library",
+    "ui-pattern"
+  ],
+  "language": "Svelte",
+  "downloaded_at": "2026-04-14T10:50:17.466Z"
+}

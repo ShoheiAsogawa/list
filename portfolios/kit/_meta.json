@@ -1,0 +1,31 @@
+{
+  "name": "HugoBlox/kit",
+  "description": "⚡ The Open Research Copilot. Build high-perf Portfolios, Lab Sites & Docs in Markdown + Jupyter. 100% Data Control. 🦫 数据科学家的开源 Copilot。一键部署 👇",
+  "stars": 9705,
+  "url": "https://github.com/HugoBlox/kit",
+  "homepage": "https://hugoblox.com/templates/",
+  "topics": [
+    "academic",
+    "blog",
+    "blog-engine",
+    "cms",
+    "data-science",
+    "documentation-tool",
+    "github-pages",
+    "hugo",
+    "hugo-theme",
+    "jupyter",
+    "netlify",
+    "open-science",
+    "page-builder",
+    "portfolio",
+    "r",
+    "rmarkdown",
+    "rstudio",
+    "static-site-generator",
+    "theme",
+    "website-builder"
+  ],
+  "language": "HTML",
+  "downloaded_at": "2026-04-14T11:17:42.956Z"
+}

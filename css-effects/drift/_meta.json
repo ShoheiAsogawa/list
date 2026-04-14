@@ -1,0 +1,16 @@
+{
+  "name": "strawdynamics/drift",
+  "description": "Easily add \"zoom on hover\" functionality to your site's images. Lightweight, no-dependency JavaScript.",
+  "stars": 1565,
+  "url": "https://github.com/strawdynamics/drift",
+  "homepage": "",
+  "topics": [
+    "drift",
+    "hacktoberfest",
+    "hover-effects",
+    "javascript",
+    "zoom-images"
+  ],
+  "language": "JavaScript",
+  "downloaded_at": "2026-04-14T11:19:21.191Z"
+}

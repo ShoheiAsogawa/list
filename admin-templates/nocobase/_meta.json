@@ -1,0 +1,31 @@
+{
+  "name": "nocobase/nocobase",
+  "description": "NocoBase is the most extensible AI-powered no-code/low-code platform for building business applications and enterprise solutions.",
+  "stars": 22115,
+  "url": "https://github.com/nocobase/nocobase",
+  "homepage": "https://www.nocobase.com",
+  "topics": [
+    "admin-dashboard",
+    "airtable",
+    "app-builder",
+    "crm",
+    "crud",
+    "developer-tools",
+    "erp",
+    "internal-tool",
+    "internal-tools",
+    "low-code",
+    "low-code-development-platform",
+    "lowcode",
+    "no-code",
+    "no-code-platform",
+    "nocode",
+    "project-management",
+    "salesforce",
+    "self-hosted",
+    "web-application",
+    "workflows"
+  ],
+  "language": "TypeScript",
+  "downloaded_at": "2026-04-14T11:14:36.823Z"
+}

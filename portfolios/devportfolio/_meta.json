@@ -1,0 +1,19 @@
+{
+  "name": "RyanFitzgerald/devportfolio",
+  "description": "A modern, minimalist portfolio template built with Astro and Tailwind CSS. Perfect for developers looking to showcase their skills, experience, and projects in a clean, professional way.",
+  "stars": 4855,
+  "url": "https://github.com/RyanFitzgerald/devportfolio",
+  "homepage": "https://ryanfitzgerald.github.io/devportfolio",
+  "topics": [
+    "javascript",
+    "portfolio",
+    "portfolio-template",
+    "portfolio-website",
+    "sass",
+    "skills",
+    "template",
+    "timeline"
+  ],
+  "language": "Astro",
+  "downloaded_at": "2026-04-14T11:18:40.351Z"
+}

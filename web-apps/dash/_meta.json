@@ -1,0 +1,29 @@
+{
+  "name": "plotly/dash",
+  "description": "Data Apps & Dashboards for Python. No JavaScript Required.",
+  "stars": 24204,
+  "url": "https://github.com/plotly/dash",
+  "homepage": "https://plotly.com/dash",
+  "topics": [
+    "bioinformatics",
+    "charting",
+    "dash",
+    "data-science",
+    "data-visualization",
+    "finance",
+    "flask",
+    "gui-framework",
+    "jupyter",
+    "modeling",
+    "plotly",
+    "plotly-dash",
+    "productivity",
+    "python",
+    "react",
+    "rstats",
+    "technical-computing",
+    "web-app"
+  ],
+  "language": "Python",
+  "downloaded_at": "2026-04-14T11:21:46.122Z"
+}

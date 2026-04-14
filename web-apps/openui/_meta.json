@@ -1,0 +1,15 @@
+{
+  "name": "wandb/openui",
+  "description": "OpenUI let's you describe UI using your imagination, then see it rendered live.",
+  "stars": 22234,
+  "url": "https://github.com/wandb/openui",
+  "homepage": "https://openui.fly.dev",
+  "topics": [
+    "ai",
+    "generative-ai",
+    "html-css-javascript",
+    "tailwindcss"
+  ],
+  "language": "TypeScript",
+  "downloaded_at": "2026-04-14T11:21:51.494Z"
+}

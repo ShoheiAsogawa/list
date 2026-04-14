@@ -1,0 +1,31 @@
+{
+  "name": "SheetJS/sheetjs",
+  "description": "📗 SheetJS Spreadsheet Data Toolkit -- New home https://git.sheetjs.com/SheetJS/sheetjs",
+  "stars": 36230,
+  "url": "https://github.com/SheetJS/sheetjs",
+  "homepage": "https://sheetjs.com/",
+  "topics": [
+    "angular",
+    "bun",
+    "csv",
+    "data",
+    "database",
+    "deno",
+    "excel",
+    "grid",
+    "html",
+    "html5",
+    "ios",
+    "javascript",
+    "json",
+    "nodejs",
+    "react",
+    "spreadsheet",
+    "table",
+    "vue",
+    "xlsx",
+    "xml"
+  ],
+  "language": null,
+  "downloaded_at": "2026-04-14T10:41:11.072Z"
+}

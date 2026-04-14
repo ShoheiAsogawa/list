@@ -1,0 +1,22 @@
+{
+  "name": "google/WebFundamentals",
+  "description": "Former git repo for WebFundamentals on developers.google.com",
+  "stars": 13877,
+  "url": "https://github.com/google/WebFundamentals",
+  "homepage": "",
+  "topics": [
+    "best-practices",
+    "chrome",
+    "chrome-browser",
+    "css",
+    "html",
+    "html5",
+    "javascript",
+    "mobile-web",
+    "progressive-web-app",
+    "web",
+    "web-app"
+  ],
+  "language": "JavaScript",
+  "downloaded_at": "2026-04-14T11:28:38.510Z"
+}

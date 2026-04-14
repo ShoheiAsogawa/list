@@ -1,0 +1,23 @@
+{
+  "name": "romboHQ/tailwindcss-motion",
+  "description": "tailwindcss-motion is a Tailwind CSS Plugin made at RomboHQ. It’s a simple, yet powerful, animation library with a simple syntax.",
+  "stars": 3299,
+  "forks": 38,
+  "url": "https://github.com/romboHQ/tailwindcss-motion",
+  "homepage": "https://rombo.co/tailwind/",
+  "topics": [
+    "animate",
+    "animation",
+    "css",
+    "design",
+    "motion",
+    "preset",
+    "tailwindcss",
+    "tailwindcss-plugin"
+  ],
+  "language": "TypeScript",
+  "created_at": "2024-09-20T19:37:08Z",
+  "updated_at": "2026-04-14T07:02:21Z",
+  "quality_score": 160,
+  "downloaded_at": "2026-04-14T11:45:41.305Z"
+}

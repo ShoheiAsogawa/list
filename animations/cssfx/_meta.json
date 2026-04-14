@@ -1,0 +1,16 @@
+{
+  "name": "jolaleye/cssfx",
+  "description": "✨ Beautifully simple click-to-copy CSS effects",
+  "stars": 6131,
+  "url": "https://github.com/jolaleye/cssfx",
+  "homepage": "https://cssfx.netlify.com",
+  "topics": [
+    "animation",
+    "css",
+    "design",
+    "svg",
+    "vue"
+  ],
+  "language": "Vue",
+  "downloaded_at": "2026-04-14T10:58:45.245Z"
+}

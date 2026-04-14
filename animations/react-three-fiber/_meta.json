@@ -1,0 +1,17 @@
+{
+  "name": "pmndrs/react-three-fiber",
+  "description": "🇨🇭 A React renderer for Three.js",
+  "stars": 30528,
+  "url": "https://github.com/pmndrs/react-three-fiber",
+  "homepage": "https://docs.pmnd.rs/react-three-fiber",
+  "topics": [
+    "3d",
+    "animation",
+    "fiber",
+    "react",
+    "renderer",
+    "threejs"
+  ],
+  "language": "TypeScript",
+  "downloaded_at": "2026-04-14T10:58:24.460Z"
+}

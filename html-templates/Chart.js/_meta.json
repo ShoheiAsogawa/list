@@ -1,0 +1,17 @@
+{
+  "name": "chartjs/Chart.js",
+  "description": "Simple HTML5 Charts using the <canvas> tag",
+  "stars": 67354,
+  "url": "https://github.com/chartjs/Chart.js",
+  "homepage": "https://www.chartjs.org/",
+  "topics": [
+    "canvas",
+    "chart",
+    "graph",
+    "html5",
+    "html5-charts",
+    "javascript"
+  ],
+  "language": "JavaScript",
+  "downloaded_at": "2026-04-14T10:40:19.680Z"
+}

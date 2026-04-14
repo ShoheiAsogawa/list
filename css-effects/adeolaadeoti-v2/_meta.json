@@ -1,0 +1,21 @@
+{
+  "name": "adeolaadeoti/adeolaadeoti-v2",
+  "description": "The second iteration of my portfolio",
+  "stars": 215,
+  "url": "https://github.com/adeolaadeoti/adeolaadeoti-v2",
+  "homepage": "https://www.adeolaadeoti.site",
+  "topics": [
+    "framer-motion",
+    "hover-effects",
+    "html-css-javascript",
+    "locomotive-scroll",
+    "nextjs",
+    "personal-site",
+    "portfolio-website",
+    "reactjs",
+    "scss",
+    "typescript"
+  ],
+  "language": "TypeScript",
+  "downloaded_at": "2026-04-14T11:19:59.130Z"
+}

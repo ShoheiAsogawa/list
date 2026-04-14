@@ -1,0 +1,19 @@
+{
+  "name": "wasp-lang/wasp",
+  "description": "The batteries-included full-stack framework for the AI era. Develop JS/TS web apps (React, Node.js, and Prisma) using declarative code that abstracts away complex full-stack features like auth, background jobs, RPC, email sending, end-to-end type safety, single-command deployment, and more.",
+  "stars": 18246,
+  "url": "https://github.com/wasp-lang/wasp",
+  "homepage": "https://wasp.sh",
+  "topics": [
+    "haskell",
+    "javascript",
+    "node",
+    "open-source",
+    "prisma",
+    "react",
+    "wasp",
+    "web-app"
+  ],
+  "language": "TypeScript",
+  "downloaded_at": "2026-04-14T11:26:49.920Z"
+}

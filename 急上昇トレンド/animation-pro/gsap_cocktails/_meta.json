@@ -1,0 +1,23 @@
+{
+  "name": "adrianhajdin/gsap_cocktails",
+  "description": "A modern cocktail website built with React and TailwindCSS, featuring smooth GSAP animations such as SplitText reveals, scroll-triggered effects, parallax scrolling, and a custom carousel.",
+  "stars": 319,
+  "forks": 159,
+  "url": "https://github.com/adrianhajdin/gsap_cocktails",
+  "homepage": "https://gsap-cocktails.vercel.app",
+  "topics": [
+    "design",
+    "gsap",
+    "react",
+    "react19",
+    "tailwind",
+    "tailwindcss",
+    "ui",
+    "vite"
+  ],
+  "language": "JavaScript",
+  "created_at": "2025-05-28T09:07:04Z",
+  "updated_at": "2026-04-14T06:38:43Z",
+  "quality_score": 140,
+  "downloaded_at": "2026-04-14T11:45:53.409Z"
+}

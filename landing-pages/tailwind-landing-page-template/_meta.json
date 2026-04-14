@@ -1,0 +1,23 @@
+{
+  "name": "cruip/tailwind-landing-page-template",
+  "description": "Simple Light is a free landing page template built on top of TailwindCSS and fully coded in React / Next.js. Made by ",
+  "stars": 4431,
+  "url": "https://github.com/cruip/tailwind-landing-page-template",
+  "homepage": "https://cruip.com",
+  "topics": [
+    "free",
+    "landing",
+    "landing-page",
+    "nextjs",
+    "page",
+    "react",
+    "reactjs",
+    "startup",
+    "tailwind",
+    "tailwindcss",
+    "vite",
+    "vitejs"
+  ],
+  "language": "TypeScript",
+  "downloaded_at": "2026-04-14T10:45:05.025Z"
+}

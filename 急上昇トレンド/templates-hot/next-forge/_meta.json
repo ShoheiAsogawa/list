@@ -1,0 +1,30 @@
+{
+  "name": "vercel/next-forge",
+  "description": "Production-grade Turborepo template for Next.js apps.",
+  "stars": 7025,
+  "forks": 645,
+  "url": "https://github.com/vercel/next-forge",
+  "homepage": "https://www.next-forge.com/",
+  "topics": [
+    "betterstack",
+    "boilerplate",
+    "clerk",
+    "dark-mode",
+    "feature-flags",
+    "neon",
+    "nextjs",
+    "posthog",
+    "prisma",
+    "react",
+    "sentry",
+    "seo",
+    "stripe",
+    "tailwindcss",
+    "typescript"
+  ],
+  "language": "TypeScript",
+  "created_at": "2023-01-02T04:19:54Z",
+  "updated_at": "2026-04-14T08:41:51Z",
+  "quality_score": 155,
+  "downloaded_at": "2026-04-14T11:47:08.068Z"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "ckissi/Learn-by-projects",
+  "description": "Programming tutorials for C, C#, Python, Javascript, Typescript, React, Go, HTML/CSS, Java. PHP and more",
+  "stars": 1430,
+  "forks": 173,
+  "url": "https://github.com/ckissi/Learn-by-projects",
+  "homepage": "https://csabakissi.com",
+  "topics": [
+    "csharp",
+    "css",
+    "flutter",
+    "golang",
+    "html",
+    "java",
+    "javascript",
+    "php",
+    "python",
+    "react",
+    "rust"
+  ],
+  "language": null,
+  "created_at": "2025-10-12T13:31:45Z",
+  "updated_at": "2026-04-12T09:43:20Z",
+  "quality_score": 180,
+  "downloaded_at": "2026-04-14T11:36:53.713Z"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "grafana/grafana",
+  "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
+  "stars": 73187,
+  "url": "https://github.com/grafana/grafana",
+  "homepage": "https://grafana.com",
+  "topics": [
+    "alerting",
+    "analytics",
+    "business-intelligence",
+    "dashboard",
+    "data-visualization",
+    "elasticsearch",
+    "go",
+    "grafana",
+    "hacktoberfest",
+    "influxdb",
+    "metrics",
+    "monitoring",
+    "mysql",
+    "postgres",
+    "prometheus"
+  ],
+  "language": "TypeScript",
+  "downloaded_at": "2026-04-14T11:02:27.896Z"
+}

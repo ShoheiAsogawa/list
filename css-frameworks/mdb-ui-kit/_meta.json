@@ -1,0 +1,25 @@
+{
+  "name": "mdbootstrap/mdb-ui-kit",
+  "description": "Bootstrap 5 & Material Design UI KIT",
+  "stars": 24272,
+  "url": "https://github.com/mdbootstrap/mdb-ui-kit",
+  "homepage": "https://mdbootstrap.com/docs/standard/",
+  "topics": [
+    "bootstrap",
+    "bootstrap-material",
+    "bootstrap-template",
+    "bootstrap-theme",
+    "bootstrap-themes",
+    "bootstrap-ui-kit",
+    "bootstrap5",
+    "css",
+    "framework",
+    "html",
+    "javascript",
+    "material",
+    "material-design",
+    "uikit"
+  ],
+  "language": "SCSS",
+  "downloaded_at": "2026-04-14T10:55:25.769Z"
+}

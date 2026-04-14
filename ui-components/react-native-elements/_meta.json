@@ -1,0 +1,20 @@
+{
+  "name": "react-native-elements/react-native-elements",
+  "description": "Cross-Platform React Native UI Toolkit",
+  "stars": 25801,
+  "url": "https://github.com/react-native-elements/react-native-elements",
+  "homepage": "https://reactnativeelements.com",
+  "topics": [
+    "android",
+    "cross-platform",
+    "hacktoberfest",
+    "ios",
+    "mobile-app",
+    "react",
+    "react-native",
+    "ui",
+    "ui-components"
+  ],
+  "language": "MDX",
+  "downloaded_at": "2026-04-14T10:51:48.254Z"
+}

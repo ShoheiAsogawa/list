@@ -1,0 +1,31 @@
+{
+  "name": "tabler/tabler",
+  "description": "Tabler is free and open-source HTML Dashboard UI Kit built on Bootstrap",
+  "stars": 40947,
+  "url": "https://github.com/tabler/tabler",
+  "homepage": "https://tabler.io",
+  "topics": [
+    "admin-dashboard",
+    "adminpanel",
+    "boilerplate-template",
+    "bootstrap",
+    "bootstrap4-theme",
+    "bootstrap5",
+    "css",
+    "dashboard",
+    "dashboard-templates",
+    "dashboards",
+    "html",
+    "html5",
+    "jekyll",
+    "modular",
+    "sass",
+    "scss",
+    "sponsors",
+    "themes",
+    "ui-kit",
+    "uikit"
+  ],
+  "language": "HTML",
+  "downloaded_at": "2026-04-14T10:41:00.752Z"
+}

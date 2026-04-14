@@ -1,0 +1,31 @@
+{
+  "name": "sourcerer-io/sourcerer-app",
+  "description": "🦄 Sourcerer app makes a visual profile from your GitHub and git repositories.",
+  "stars": 6745,
+  "url": "https://github.com/sourcerer-io/sourcerer-app",
+  "homepage": "https://sourcerer.io/start",
+  "topics": [
+    "analytics",
+    "curriculum-vitae",
+    "cv",
+    "data-visualization",
+    "engineer",
+    "engineering",
+    "freelance",
+    "freelancer",
+    "git",
+    "kotlin",
+    "portfolio",
+    "portfolio-page",
+    "professional-growth",
+    "profile",
+    "programmer",
+    "resume",
+    "skills",
+    "skills-assessment",
+    "social-networks",
+    "sourcerer"
+  ],
+  "language": "Kotlin",
+  "downloaded_at": "2026-04-14T11:18:30.408Z"
+}

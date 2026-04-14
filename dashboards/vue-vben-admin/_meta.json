@@ -1,0 +1,25 @@
+{
+  "name": "vbenjs/vue-vben-admin",
+  "description": "A modern vue admin panel built with Vue3, Shadcn UI, Vite, TypeScript, and Monorepo. It's fast!",
+  "stars": 32073,
+  "url": "https://github.com/vbenjs/vue-vben-admin",
+  "homepage": "https://www.vben.pro",
+  "topics": [
+    "admin-template",
+    "ant-design",
+    "element-plus",
+    "monorepo",
+    "naive-ui",
+    "shadcn-ui",
+    "tsx",
+    "typescript",
+    "vben",
+    "vite",
+    "vite-template",
+    "vue-router",
+    "vue3",
+    "vuex"
+  ],
+  "language": "Vue",
+  "downloaded_at": "2026-04-14T11:07:37.969Z"
+}

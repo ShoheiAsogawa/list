@@ -1,0 +1,21 @@
+{
+  "name": "NigelOToole/direction-reveal",
+  "description": "Detects the direction a user enters or leaves an element allowing you to reveal or hide content based on this direction.",
+  "stars": 519,
+  "url": "https://github.com/NigelOToole/direction-reveal",
+  "homepage": "http://nigelotoole.github.io/direction-reveal/",
+  "topics": [
+    "es6",
+    "es6-modules",
+    "gallery",
+    "hover",
+    "hover-effects",
+    "javascript",
+    "reveal",
+    "sass",
+    "vanilla-javascript",
+    "vanilla-js"
+  ],
+  "language": "CSS",
+  "downloaded_at": "2026-04-14T11:19:35.035Z"
+}

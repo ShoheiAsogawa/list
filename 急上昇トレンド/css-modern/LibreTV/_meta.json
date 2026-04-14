@@ -1,0 +1,20 @@
+{
+  "name": "LibreSpark/LibreTV",
+  "description": "一分钟搭建影视站，支持Vercel/Docker等部署方式",
+  "stars": 13327,
+  "forks": 27121,
+  "url": "https://github.com/LibreSpark/LibreTV",
+  "homepage": "https://libretv.is-an.org",
+  "topics": [
+    "css",
+    "html",
+    "movie-web-app",
+    "movies-and-cinemas",
+    "tv"
+  ],
+  "language": "JavaScript",
+  "created_at": "2025-04-06T10:52:08Z",
+  "updated_at": "2026-04-14T08:10:31Z",
+  "quality_score": 200,
+  "downloaded_at": "2026-04-14T11:36:15.266Z"
+}

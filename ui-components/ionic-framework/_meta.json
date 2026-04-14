@@ -1,0 +1,29 @@
+{
+  "name": "ionic-team/ionic-framework",
+  "description": "A powerful cross-platform UI toolkit for building native-quality iOS, Android, and Progressive Web Apps with HTML, CSS, and JavaScript.",
+  "stars": 52455,
+  "url": "https://github.com/ionic-team/ionic-framework",
+  "homepage": "https://ionicframework.com",
+  "topics": [
+    "angular",
+    "capacitor",
+    "framework",
+    "frontend",
+    "ionic",
+    "ios",
+    "javascript",
+    "material-design",
+    "mobile",
+    "pwa",
+    "react",
+    "stencil",
+    "stenciljs",
+    "typescript",
+    "ui-components",
+    "vue",
+    "web",
+    "webcomponents"
+  ],
+  "language": "TypeScript",
+  "downloaded_at": "2026-04-14T10:48:00.017Z"
+}

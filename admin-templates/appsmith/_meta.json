@@ -1,0 +1,31 @@
+{
+  "name": "appsmithorg/appsmith",
+  "description": "Platform to build admin panels, internal tools, and dashboards. Integrates with 25+ databases and any API.",
+  "stars": 39610,
+  "url": "https://github.com/appsmithorg/appsmith",
+  "homepage": "https://www.appsmith.com",
+  "topics": [
+    "admin-dashboard",
+    "admin-panels",
+    "app-builder",
+    "automation",
+    "crud",
+    "custom-internal",
+    "developer-tools",
+    "gui",
+    "gui-application",
+    "hacktoberfest",
+    "internal-tools",
+    "java",
+    "javascript",
+    "low-code",
+    "low-code-framework",
+    "react",
+    "self-hosted",
+    "typescript",
+    "webdevelopment",
+    "workflows"
+  ],
+  "language": "TypeScript",
+  "downloaded_at": "2026-04-14T11:10:43.907Z"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "airbnb/lottie-android",
+  "description": "Render After Effects animations natively on Android and iOS, Web, and React Native",
+  "stars": 35594,
+  "url": "https://github.com/airbnb/lottie-android",
+  "homepage": "http://airbnb.io/lottie/",
+  "topics": [
+    "after-effects",
+    "airbnb",
+    "android",
+    "animation",
+    "lottie"
+  ],
+  "language": "Java",
+  "downloaded_at": "2026-04-14T10:57:42.970Z"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "miantiao-me/Sink",
+  "description": "⚡ A Simple / Speedy / Secure Link Shortener with Analytics, 100% run on Cloudflare.",
+  "stars": 6515,
+  "forks": 4447,
+  "url": "https://github.com/miantiao-me/Sink",
+  "homepage": "https://Sink.Cool",
+  "topics": [
+    "analytics",
+    "bitly-alternative",
+    "cloudflare",
+    "hacktoberfest",
+    "link-shortener",
+    "nuxt",
+    "nuxthub",
+    "shadcn-ui",
+    "tailwindcss",
+    "url-shortener",
+    "web-analytics"
+  ],
+  "language": "Vue",
+  "created_at": "2024-05-05T13:53:54Z",
+  "updated_at": "2026-04-14T08:22:55Z",
+  "quality_score": 180,
+  "downloaded_at": "2026-04-14T11:35:13.356Z"
+}

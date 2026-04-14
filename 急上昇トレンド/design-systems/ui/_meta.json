@@ -1,0 +1,30 @@
+{
+  "name": "blazorblueprintui/ui",
+  "description": "A collection of accessible, headless primitives and beautifully-designed components for Blazor inspired by shadcn/ui.",
+  "stars": 365,
+  "forks": 25,
+  "url": "https://github.com/blazorblueprintui/ui",
+  "homepage": "https://blazorblueprintui.com",
+  "topics": [
+    "accessibility",
+    "aspnetcore",
+    "blazor",
+    "component-library",
+    "components",
+    "csharp",
+    "design-system",
+    "dotnet",
+    "headless-ui",
+    "primitives",
+    "radix-ui",
+    "shadcn-ui",
+    "tailwindcss",
+    "ui",
+    "ui-components"
+  ],
+  "language": "C#",
+  "created_at": "2025-11-14T16:33:03Z",
+  "updated_at": "2026-04-14T11:03:25Z",
+  "quality_score": 190,
+  "downloaded_at": "2026-04-14T11:43:40.514Z"
+}

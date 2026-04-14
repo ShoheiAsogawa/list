@@ -1,0 +1,21 @@
+{
+  "name": "iview/iview",
+  "description": "A high quality UI Toolkit built on Vue.js 2.0",
+  "stars": 23829,
+  "url": "https://github.com/iview/iview",
+  "homepage": "http://iview.talkingdata.com",
+  "topics": [
+    "components",
+    "css",
+    "design-systems",
+    "frontend",
+    "iview",
+    "javascript",
+    "ui-design",
+    "ui-kit",
+    "vue",
+    "vue-components"
+  ],
+  "language": "Vue",
+  "downloaded_at": "2026-04-14T10:51:55.838Z"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "videojs/video.js",
+  "description": "Video.js - open source HTML5 video player",
+  "stars": 39692,
+  "url": "https://github.com/videojs/video.js",
+  "homepage": "https://videojs.com",
+  "topics": [
+    "dash",
+    "hls",
+    "html",
+    "html5",
+    "html5-audio",
+    "html5-video",
+    "javascript",
+    "player",
+    "video",
+    "video-player",
+    "videojs"
+  ],
+  "language": "JavaScript",
+  "downloaded_at": "2026-04-14T10:41:08.509Z"
+}

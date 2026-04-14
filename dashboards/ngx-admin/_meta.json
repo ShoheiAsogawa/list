@@ -1,0 +1,31 @@
+{
+  "name": "akveo/ngx-admin",
+  "description": "Customizable admin dashboard template based on Angular 10+",
+  "stars": 25798,
+  "url": "https://github.com/akveo/ngx-admin",
+  "homepage": "https://akveo.github.io/ngx-admin/",
+  "topics": [
+    "admin",
+    "admin-dashboard",
+    "admin-template",
+    "admin-ui",
+    "angular-dashboard-template",
+    "angular10",
+    "angular2",
+    "angular9",
+    "bootstrap4",
+    "dashboard",
+    "framework",
+    "material-theme",
+    "ng2",
+    "ng2-admin",
+    "ngx-admin",
+    "responsive",
+    "sass",
+    "theme",
+    "typescript",
+    "webpack"
+  ],
+  "language": "TypeScript",
+  "downloaded_at": "2026-04-14T11:07:44.465Z"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "cocktailpeanut/dalai",
+  "description": "The simplest way to run LLaMA on your local machine",
+  "stars": 12957,
+  "forks": 1345,
+  "url": "https://github.com/cocktailpeanut/dalai",
+  "homepage": "https://cocktailpeanut.github.io/dalai",
+  "topics": [
+    "ai",
+    "llama",
+    "llm"
+  ],
+  "language": "CSS",
+  "created_at": "2023-03-12T20:07:32Z",
+  "updated_at": "2026-04-13T05:25:22Z",
+  "quality_score": 185,
+  "downloaded_at": "2026-04-14T11:34:44.389Z"
+}

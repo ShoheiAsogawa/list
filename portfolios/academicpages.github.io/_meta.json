@@ -1,0 +1,18 @@
+{
+  "name": "academicpages/academicpages.github.io",
+  "description": "Github Pages template based upon HTML and Markdown for personal, portfolio-based websites.",
+  "stars": 16799,
+  "url": "https://github.com/academicpages/academicpages.github.io",
+  "homepage": "https://academicpages.github.io",
+  "topics": [
+    "academic-website",
+    "github-pages",
+    "jekyll",
+    "jekyll-theme",
+    "markdown",
+    "personal-website",
+    "portfolio-website"
+  ],
+  "language": "SCSS",
+  "downloaded_at": "2026-04-14T11:17:25.062Z"
+}

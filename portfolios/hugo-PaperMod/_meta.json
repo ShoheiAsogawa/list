@@ -1,0 +1,27 @@
+{
+  "name": "adityatelange/hugo-PaperMod",
+  "description": " A fast, clean, responsive Hugo theme.",
+  "stars": 13361,
+  "url": "https://github.com/adityatelange/hugo-PaperMod",
+  "homepage": "https://adityatelange.github.io/hugo-PaperMod/",
+  "topics": [
+    "blog",
+    "blog-theme",
+    "clean",
+    "fast",
+    "feature-rich",
+    "grayscale",
+    "high-performance",
+    "hugo",
+    "hugo-blog-theme",
+    "hugo-theme",
+    "mit-license",
+    "multilingual",
+    "papermod",
+    "portfolio",
+    "theme",
+    "well-documented"
+  ],
+  "language": "HTML",
+  "downloaded_at": "2026-04-14T11:17:29.946Z"
+}

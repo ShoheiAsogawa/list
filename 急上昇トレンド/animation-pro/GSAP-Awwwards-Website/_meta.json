@@ -1,0 +1,20 @@
+{
+  "name": "Fullstack-Empire/GSAP-Awwwards-Website",
+  "description": "Ready to build a website that has won an Awwwards Site of the Day? This tutorial guides you through creating a stunning, interactive site using GSAP, ReactJS, and Tailwind CSS.",
+  "stars": 223,
+  "forks": 56,
+  "url": "https://github.com/Fullstack-Empire/GSAP-Awwwards-Website",
+  "homepage": "",
+  "topics": [
+    "awwwards",
+    "gsap",
+    "gsap-scrolltrigger",
+    "reactjs",
+    "tailwindcss-v4"
+  ],
+  "language": "JavaScript",
+  "created_at": "2025-06-14T16:05:58Z",
+  "updated_at": "2026-04-08T22:30:52Z",
+  "quality_score": 109,
+  "downloaded_at": "2026-04-14T11:46:01.220Z"
+}

@@ -1,0 +1,30 @@
+{
+  "name": "ghostfolio/ghostfolio",
+  "description": "Open Source Wealth Management Software. Angular + NestJS + Prisma + Nx + TypeScript 🤍",
+  "stars": 8131,
+  "url": "https://github.com/ghostfolio/ghostfolio",
+  "homepage": "https://Ghostfol.io",
+  "topics": [
+    "angular",
+    "etf",
+    "finance",
+    "fintech",
+    "ghostfolio",
+    "hacktoberfest",
+    "investing",
+    "nestjs",
+    "oss",
+    "personal-finance",
+    "portfolio",
+    "prisma",
+    "software",
+    "stock",
+    "tracker",
+    "trading",
+    "typescript",
+    "wealth-management",
+    "web"
+  ],
+  "language": "TypeScript",
+  "downloaded_at": "2026-04-14T11:17:58.534Z"
+}

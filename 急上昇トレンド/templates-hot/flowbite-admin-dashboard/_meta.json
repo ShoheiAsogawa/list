@@ -1,0 +1,27 @@
+{
+  "name": "themesberg/flowbite-admin-dashboard",
+  "description": "Free and open-source admin dashboard template built with Tailwind CSS and Flowbite",
+  "stars": 2831,
+  "forks": 629,
+  "url": "https://github.com/themesberg/flowbite-admin-dashboard",
+  "homepage": "https://flowbite-admin-dashboard.vercel.app",
+  "topics": [
+    "admin-dashboard",
+    "charts",
+    "css",
+    "dashboard",
+    "flowbite",
+    "html",
+    "hugo",
+    "javascript",
+    "tailwind",
+    "tailwindcss",
+    "webpack",
+    "widget"
+  ],
+  "language": "HTML",
+  "created_at": "2023-01-09T15:52:21Z",
+  "updated_at": "2026-04-14T09:59:25Z",
+  "quality_score": 155,
+  "downloaded_at": "2026-04-14T11:47:14.375Z"
+}

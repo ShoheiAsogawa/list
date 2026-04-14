@@ -1,0 +1,27 @@
+{
+  "name": "libgdx/libgdx",
+  "description": "Desktop/Android/HTML5/iOS Java game development framework",
+  "stars": 25000,
+  "url": "https://github.com/libgdx/libgdx",
+  "homepage": "http://www.libgdx.com/",
+  "topics": [
+    "2d",
+    "3d",
+    "android",
+    "cross-platform",
+    "framework",
+    "game",
+    "game-development",
+    "game-engine",
+    "gamedev",
+    "html5",
+    "ios",
+    "java",
+    "libgdx",
+    "linux",
+    "macosx",
+    "windows"
+  ],
+  "language": "Java",
+  "downloaded_at": "2026-04-14T10:42:07.371Z"
+}

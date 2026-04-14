@@ -1,0 +1,30 @@
+{
+  "name": "l-hammer/You-need-to-know-css",
+  "description": "💄CSS tricks for web developers~",
+  "stars": 5454,
+  "url": "https://github.com/l-hammer/You-need-to-know-css",
+  "homepage": "https://lhammer.cn/You-need-to-know-css/",
+  "topics": [
+    "css",
+    "css-animations",
+    "css-center",
+    "css-effects",
+    "css-experiment",
+    "css-flexbox",
+    "css-layout",
+    "css-properties",
+    "css-scrollbar",
+    "css-shadow-parts",
+    "css-shapes",
+    "css-snippets",
+    "css-transitions",
+    "css-tricks",
+    "css-variables",
+    "css3",
+    "cssnext",
+    "docsify",
+    "pseudo-elements"
+  ],
+  "language": "CSS",
+  "downloaded_at": "2026-04-14T11:19:14.689Z"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "tailwindlabs/headlessui",
+  "description": "Completely unstyled, fully accessible UI components, designed to integrate beautifully with Tailwind CSS.",
+  "stars": 28507,
+  "url": "https://github.com/tailwindlabs/headlessui",
+  "homepage": "https://headlessui.com",
+  "topics": [
+    "a11y",
+    "accessibility",
+    "components",
+    "headless-ui",
+    "headlessui",
+    "react",
+    "tailwindcss",
+    "vue"
+  ],
+  "language": "TypeScript",
+  "downloaded_at": "2026-04-14T10:51:27.714Z"
+}

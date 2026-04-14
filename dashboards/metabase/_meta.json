@@ -1,0 +1,29 @@
+{
+  "name": "metabase/metabase",
+  "description": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:",
+  "stars": 46843,
+  "url": "https://github.com/metabase/metabase",
+  "homepage": "https://metabase.com",
+  "topics": [
+    "analytics",
+    "bi",
+    "business-intelligence",
+    "businessintelligence",
+    "clojure",
+    "dashboard",
+    "data",
+    "data-analysis",
+    "data-visualization",
+    "database",
+    "metabase",
+    "mysql",
+    "postgres",
+    "postgresql",
+    "reporting",
+    "slack",
+    "sql-editor",
+    "visualization"
+  ],
+  "language": "Clojure",
+  "downloaded_at": "2026-04-14T11:07:08.493Z"
+}

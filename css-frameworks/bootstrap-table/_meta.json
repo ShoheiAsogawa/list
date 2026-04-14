@@ -1,0 +1,29 @@
+{
+  "name": "wenzhixin/bootstrap-table",
+  "description": "An extended table for integration with some of the most widely used CSS frameworks. (Supports Bootstrap, Semantic UI, Bulma, Material Design, Foundation, Vue.js)",
+  "stars": 11821,
+  "url": "https://github.com/wenzhixin/bootstrap-table",
+  "homepage": "https://bootstrap-table.com/",
+  "topics": [
+    "bootstrap",
+    "bootstrap-table",
+    "bulma",
+    "checkbox",
+    "css",
+    "css-framework",
+    "datatables",
+    "foundation",
+    "hacktoberfest",
+    "material",
+    "material-design",
+    "materialize",
+    "pagination",
+    "radio",
+    "semantic",
+    "semantic-ui",
+    "table",
+    "vue"
+  ],
+  "language": "JavaScript",
+  "downloaded_at": "2026-04-14T10:56:09.043Z"
+}

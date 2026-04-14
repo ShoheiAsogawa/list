@@ -1,0 +1,23 @@
+{
+  "name": "xitanggg/open-resume",
+  "description": "OpenResume is a powerful open-source resume builder and resume parser. https://open-resume.com/",
+  "stars": 8546,
+  "forks": 974,
+  "url": "https://github.com/xitanggg/open-resume",
+  "homepage": "https://open-resume.com",
+  "topics": [
+    "nextjs",
+    "react",
+    "resume",
+    "resume-builder",
+    "resume-parser",
+    "resume-template",
+    "tailwindcss",
+    "typescript"
+  ],
+  "language": "TypeScript",
+  "created_at": "2023-06-24T06:06:30Z",
+  "updated_at": "2026-04-14T08:14:22Z",
+  "quality_score": 165,
+  "downloaded_at": "2026-04-14T11:46:56.634Z"
+}

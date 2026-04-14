@@ -1,0 +1,17 @@
+{
+  "name": "phpmyadmin/phpmyadmin",
+  "description": "A web interface for MySQL and MariaDB",
+  "stars": 7850,
+  "url": "https://github.com/phpmyadmin/phpmyadmin",
+  "homepage": "https://www.phpmyadmin.net/",
+  "topics": [
+    "hacktoberfest",
+    "mariadb",
+    "mysql",
+    "php",
+    "phpmyadmin",
+    "web-app"
+  ],
+  "language": "PHP",
+  "downloaded_at": "2026-04-14T11:29:13.026Z"
+}

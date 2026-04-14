@@ -1,0 +1,19 @@
+{
+  "name": "themesberg/landwind",
+  "description": "Responsive and clean landing page built with Tailwind CSS and Flowbite",
+  "stars": 1010,
+  "url": "https://github.com/themesberg/landwind",
+  "homepage": "https://demo.themesberg.com/landwind/",
+  "topics": [
+    "css",
+    "flowbite",
+    "html",
+    "landing",
+    "landing-page",
+    "tailwind",
+    "tailwind-css",
+    "tailwindcss"
+  ],
+  "language": "HTML",
+  "downloaded_at": "2026-04-14T10:45:40.773Z"
+}

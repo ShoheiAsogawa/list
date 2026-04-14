@@ -1,0 +1,19 @@
+{
+  "name": "repplus/rep-chrome",
+  "description": "rep+ — Burp-style HTTP Repeater for Chrome DevTools with built‑in AI to explain requests and suggest attacks",
+  "stars": 1562,
+  "forks": 184,
+  "url": "https://github.com/repplus/rep-chrome",
+  "homepage": "",
+  "topics": [
+    "css",
+    "html",
+    "javascript",
+    "markdown"
+  ],
+  "language": "JavaScript",
+  "created_at": "2025-11-20T15:45:51Z",
+  "updated_at": "2026-04-13T14:15:45Z",
+  "quality_score": 195,
+  "downloaded_at": "2026-04-14T11:36:26.483Z"
+}

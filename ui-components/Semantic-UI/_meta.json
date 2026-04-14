@@ -1,0 +1,21 @@
+{
+  "name": "Semantic-Org/Semantic-UI",
+  "description": "Semantic is a UI component framework based around useful principles from natural language.",
+  "stars": 51115,
+  "url": "https://github.com/Semantic-Org/Semantic-UI",
+  "homepage": "http://www.semantic-ui.com",
+  "topics": [
+    "button",
+    "css-framework",
+    "dropdown",
+    "flexbox",
+    "popup",
+    "semantic",
+    "sidebar",
+    "tooltip",
+    "ui",
+    "ui-components"
+  ],
+  "language": "JavaScript",
+  "downloaded_at": "2026-04-14T10:48:10.532Z"
+}

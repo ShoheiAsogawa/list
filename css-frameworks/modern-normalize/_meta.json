@@ -1,0 +1,17 @@
+{
+  "name": "sindresorhus/modern-normalize",
+  "description": "🐒 Normalize browsers' default style",
+  "stars": 7296,
+  "url": "https://github.com/sindresorhus/modern-normalize",
+  "homepage": "",
+  "topics": [
+    "css",
+    "css-library",
+    "css-reset",
+    "normalize",
+    "normalize-css",
+    "npm-package"
+  ],
+  "language": "TypeScript",
+  "downloaded_at": "2026-04-14T10:56:10.811Z"
+}

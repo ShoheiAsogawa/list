@@ -1,0 +1,23 @@
+{
+  "name": "picocss/pico",
+  "description": "Minimal CSS Framework for semantic HTML",
+  "stars": 16519,
+  "url": "https://github.com/picocss/pico",
+  "homepage": "https://picocss.com",
+  "topics": [
+    "css",
+    "css-framework",
+    "dark-mode",
+    "dark-theme",
+    "lightweight",
+    "minimal",
+    "minimalist",
+    "minimalistic",
+    "native-html",
+    "scss",
+    "scss-framework",
+    "semantic"
+  ],
+  "language": "CSS",
+  "downloaded_at": "2026-04-14T10:55:32.741Z"
+}

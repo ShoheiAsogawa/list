@@ -1,0 +1,21 @@
+{
+  "name": "lucide-icons/lucide",
+  "description": "Beautiful & consistent icon toolkit made by the community. Open-source project and a fork of Feather Icons.",
+  "stars": 22122,
+  "url": "https://github.com/lucide-icons/lucide",
+  "homepage": "https://lucide.dev",
+  "topics": [
+    "feather-icons",
+    "figma",
+    "icons",
+    "react",
+    "svg",
+    "svg-icons",
+    "svgs",
+    "ui-components",
+    "ui-design",
+    "vue"
+  ],
+  "language": "TypeScript",
+  "downloaded_at": "2026-04-14T10:52:31.122Z"
+}

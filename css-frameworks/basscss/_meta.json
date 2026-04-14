@@ -1,0 +1,19 @@
+{
+  "name": "basscss/basscss",
+  "description": "Low-level CSS Toolkit – the original Functional/Utility/Atomic CSS library",
+  "stars": 5894,
+  "url": "https://github.com/basscss/basscss",
+  "homepage": "https://basscss.com",
+  "topics": [
+    "atomic-css",
+    "basscss",
+    "css",
+    "design-system",
+    "functional-css",
+    "oocss",
+    "utility",
+    "utility-css"
+  ],
+  "language": "CSS",
+  "downloaded_at": "2026-04-14T10:56:13.159Z"
+}

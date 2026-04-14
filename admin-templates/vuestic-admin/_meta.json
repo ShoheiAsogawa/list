@@ -1,0 +1,28 @@
+{
+  "name": "epicmaxco/vuestic-admin",
+  "description": "Vuestic Admin is an open-source, ready-to-use admin template suite designed for rapid development, easy maintenance, and high accessibility. Built on Vuestic UI, Vue 3, Vite, Pinia, and Tailwind CSS. Maintained by Epicmax (@epicmaxco).",
+  "stars": 10952,
+  "url": "https://github.com/epicmaxco/vuestic-admin",
+  "homepage": "https://admin.vuestic.dev",
+  "topics": [
+    "admin-dashboard",
+    "admin-dashboard-ui",
+    "admin-panel",
+    "admin-template",
+    "admin-tools",
+    "admin-ui",
+    "dashboard",
+    "es6",
+    "ui-components",
+    "ui-kit",
+    "ui-kit-",
+    "vue",
+    "vue-components",
+    "vue-router",
+    "vue2",
+    "vuejs",
+    "vuex"
+  ],
+  "language": "Vue",
+  "downloaded_at": "2026-04-14T11:16:28.053Z"
+}

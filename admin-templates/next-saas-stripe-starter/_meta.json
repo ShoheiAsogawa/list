@@ -1,0 +1,26 @@
+{
+  "name": "mickasmt/next-saas-stripe-starter",
+  "description": "Open-source SaaS Starter with User Roles & Admin Panel. Built using Next.js 14, Prisma, Neon, Auth.js v5, Resend, React Email, Shadcn/ui, Stripe, Server Actions.",
+  "stars": 2970,
+  "url": "https://github.com/mickasmt/next-saas-stripe-starter",
+  "homepage": "https://next-saas-stripe-starter.vercel.app",
+  "topics": [
+    "admin-panel",
+    "authjs",
+    "contentlayer",
+    "neondb",
+    "nextjs",
+    "nextjs14",
+    "pricing-table",
+    "prisma",
+    "react",
+    "react-email",
+    "resend",
+    "server-actions",
+    "shadcn-ui",
+    "stripe",
+    "userrole"
+  ],
+  "language": "TypeScript",
+  "downloaded_at": "2026-04-14T11:17:04.884Z"
+}

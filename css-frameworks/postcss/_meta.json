@@ -1,0 +1,16 @@
+{
+  "name": "postcss/postcss",
+  "description": "Transforming styles with JS plugins",
+  "stars": 28967,
+  "url": "https://github.com/postcss/postcss",
+  "homepage": "https://postcss.org",
+  "topics": [
+    "ast",
+    "css",
+    "framework",
+    "parser",
+    "postcss"
+  ],
+  "language": "TypeScript",
+  "downloaded_at": "2026-04-14T10:55:20.829Z"
+}

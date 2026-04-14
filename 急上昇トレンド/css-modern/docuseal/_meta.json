@@ -1,0 +1,28 @@
+{
+  "name": "docusealco/docuseal",
+  "description": "Open source DocuSign alternative. Create, fill, and sign digital documents ✍️",
+  "stars": 11724,
+  "forks": 1014,
+  "url": "https://github.com/docusealco/docuseal",
+  "homepage": "https://www.docuseal.com",
+  "topics": [
+    "document-signing",
+    "documents",
+    "e-signature",
+    "hotwired-turbo",
+    "open-source",
+    "pdf",
+    "pdf-sign",
+    "pdf-signature",
+    "ruby-on-rails",
+    "self-hosted",
+    "tailwindcss",
+    "vue",
+    "webpack"
+  ],
+  "language": "Ruby",
+  "created_at": "2023-07-03T19:54:54Z",
+  "updated_at": "2026-04-14T11:16:23Z",
+  "quality_score": 175,
+  "downloaded_at": "2026-04-14T11:37:27.399Z"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "glanceapp/glance",
+  "description": "A self-hosted dashboard that puts all your feeds in one place",
+  "stars": 33369,
+  "url": "https://github.com/glanceapp/glance",
+  "homepage": "",
+  "topics": [
+    "aggregator",
+    "dashboard",
+    "docker",
+    "feed-reader",
+    "go",
+    "homelab",
+    "homepage",
+    "monitoring",
+    "reddit",
+    "rss",
+    "rss-reader",
+    "self-hosted",
+    "startpage",
+    "youtube"
+  ],
+  "language": "Go",
+  "downloaded_at": "2026-04-14T11:07:18.405Z"
+}

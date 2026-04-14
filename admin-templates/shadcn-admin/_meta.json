@@ -1,0 +1,16 @@
+{
+  "name": "satnaing/shadcn-admin",
+  "description": "Admin Dashboard UI built with Shadcn and Vite.",
+  "stars": 11741,
+  "url": "https://github.com/satnaing/shadcn-admin",
+  "homepage": "https://shadcn-admin.netlify.app/",
+  "topics": [
+    "admin-dashboard",
+    "admin-panel",
+    "dashboard",
+    "shadcn-admin",
+    "shadcn-ui"
+  ],
+  "language": "TypeScript",
+  "downloaded_at": "2026-04-14T11:16:24.125Z"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "MoncyDev/Portfolio-Website",
+  "description": "My Portfolio Website Showcasing the website 3d interactions or experience and my work.",
+  "stars": 811,
+  "forks": 300,
+  "url": "https://github.com/MoncyDev/Portfolio-Website",
+  "homepage": "https://www.moncy.dev",
+  "topics": [
+    "design",
+    "gsap",
+    "javascript",
+    "portfolio",
+    "react",
+    "threejs",
+    "web"
+  ],
+  "language": "TypeScript",
+  "created_at": "2025-01-15T15:15:15Z",
+  "updated_at": "2026-04-14T09:50:06Z",
+  "quality_score": 165,
+  "downloaded_at": "2026-04-14T11:45:39.601Z"
+}

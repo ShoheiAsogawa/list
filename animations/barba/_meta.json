@@ -1,0 +1,26 @@
+{
+  "name": "barbajs/barba",
+  "description": "Create badass, fluid and smooth transitions between your website’s pages",
+  "stars": 12896,
+  "url": "https://github.com/barbajs/barba",
+  "homepage": "https://barba.js.org/",
+  "topics": [
+    "animation",
+    "barba",
+    "barbajs",
+    "css",
+    "fluid",
+    "library",
+    "page",
+    "page-transitions",
+    "plugin-system",
+    "prefetch",
+    "router",
+    "single-page-application",
+    "smooth",
+    "spa",
+    "transition"
+  ],
+  "language": "TypeScript",
+  "downloaded_at": "2026-04-14T10:58:38.785Z"
+}

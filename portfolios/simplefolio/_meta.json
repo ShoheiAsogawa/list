@@ -1,0 +1,23 @@
+{
+  "name": "cobiwave/simplefolio",
+  "description": "⚡️ A minimal portfolio template for Developers",
+  "stars": 14119,
+  "url": "https://github.com/cobiwave/simplefolio",
+  "homepage": "https://the-simplefolio.netlify.app/",
+  "topics": [
+    "css",
+    "css3",
+    "html",
+    "html5",
+    "javascript",
+    "minimal-portfolio-template",
+    "parcel",
+    "parcel-bundler",
+    "portfolio",
+    "scss",
+    "simplefolio",
+    "template"
+  ],
+  "language": "SCSS",
+  "downloaded_at": "2026-04-14T11:17:27.380Z"
+}

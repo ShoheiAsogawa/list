@@ -1,0 +1,16 @@
+{
+  "name": "jgthms/bulma",
+  "description": "Modern CSS framework based on Flexbox",
+  "stars": 50069,
+  "url": "https://github.com/jgthms/bulma",
+  "homepage": "https://bulma.io",
+  "topics": [
+    "css",
+    "css-framework",
+    "design",
+    "flexbox",
+    "html"
+  ],
+  "language": "CSS",
+  "downloaded_at": "2026-04-14T10:54:57.704Z"
+}

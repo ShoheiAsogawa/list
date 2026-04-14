@@ -1,0 +1,23 @@
+{
+  "name": "z2586300277/three-editor",
+  "description": "Three.js Editor  一个基于three.js 的低代码编辑器 -- star -- 点星星",
+  "stars": 526,
+  "forks": 96,
+  "url": "https://github.com/z2586300277/three-editor",
+  "homepage": "https://z2586300277.github.io/three-editor/dist",
+  "topics": [
+    "datgui",
+    "gsap",
+    "javascript",
+    "low-code",
+    "npm-package",
+    "three-editor",
+    "threejs",
+    "vue3"
+  ],
+  "language": "JavaScript",
+  "created_at": "2024-05-08T05:42:53Z",
+  "updated_at": "2026-04-11T14:23:45Z",
+  "quality_score": 105,
+  "downloaded_at": "2026-04-14T11:46:16.042Z"
+}

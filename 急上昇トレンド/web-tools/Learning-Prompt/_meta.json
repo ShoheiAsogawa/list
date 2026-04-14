@@ -1,0 +1,18 @@
+{
+  "name": "thinkingjimmy/Learning-Prompt",
+  "description": "Free prompt engineering online course. ChatGPT and Midjourney tutorials are now included!",
+  "stars": 5320,
+  "forks": 403,
+  "url": "https://github.com/thinkingjimmy/Learning-Prompt",
+  "homepage": "https://learningprompt.wiki",
+  "topics": [
+    "prompt",
+    "prompt-engineering",
+    "prompt-toolkit"
+  ],
+  "language": "CSS",
+  "created_at": "2023-03-06T09:39:35Z",
+  "updated_at": "2026-04-14T07:46:20Z",
+  "quality_score": 155,
+  "downloaded_at": "2026-04-14T11:42:37.714Z"
+}

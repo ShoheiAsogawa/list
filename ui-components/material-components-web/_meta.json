@@ -1,0 +1,16 @@
+{
+  "name": "material-components/material-components-web",
+  "description": "Modular and customizable Material Design UI components for the web",
+  "stars": 17078,
+  "url": "https://github.com/material-components/material-components-web",
+  "homepage": "https://material.io/develop/web",
+  "topics": [
+    "css",
+    "javascript",
+    "material-components",
+    "material-design",
+    "web"
+  ],
+  "language": "TypeScript",
+  "downloaded_at": "2026-04-14T10:53:37.966Z"
+}

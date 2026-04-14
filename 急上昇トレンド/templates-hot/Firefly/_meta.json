@@ -1,0 +1,28 @@
+{
+  "name": "CuteLeaf/Firefly",
+  "description": "流萤，清新美观的 Astro 静态博客主题模板 | Firefly, fresh and aesthetic Astro blog theme template, Secondary development based on Fuwari.",
+  "stars": 815,
+  "forks": 364,
+  "url": "https://github.com/CuteLeaf/Firefly",
+  "homepage": "https://firefly.cuteleaf.cn",
+  "topics": [
+    "acg",
+    "acgn",
+    "astro",
+    "blog",
+    "blog-template",
+    "blog-theme",
+    "cms",
+    "firefly",
+    "mag",
+    "material-design",
+    "materialdesign",
+    "template",
+    "theme"
+  ],
+  "language": "Astro",
+  "created_at": "2025-10-11T12:36:10Z",
+  "updated_at": "2026-04-14T09:49:17Z",
+  "quality_score": 180,
+  "downloaded_at": "2026-04-14T11:46:49.256Z"
+}

@@ -1,0 +1,31 @@
+{
+  "name": "HugoBlox/hugo-theme-academic-cv",
+  "description": "🎓 无需编写任何代码即可轻松创建漂亮的学术网站 Easily create a beautiful academic résumé or educational website using Hugo and GitHub. No code.",
+  "stars": 4885,
+  "url": "https://github.com/HugoBlox/hugo-theme-academic-cv",
+  "homepage": "https://hugoblox.com/templates/academic-cv",
+  "topics": [
+    "academic",
+    "academic-website",
+    "blog-engine",
+    "blogdown",
+    "digital-garden",
+    "hugo",
+    "hugo-academic",
+    "hugo-site",
+    "hugo-theme",
+    "netlify",
+    "obsidian",
+    "personal-website",
+    "portfolio-template",
+    "portfolio-website",
+    "resume-builder",
+    "resume-template",
+    "rmarkdown",
+    "roamresearch",
+    "rstudio",
+    "website-generation"
+  ],
+  "language": "Jupyter Notebook",
+  "downloaded_at": "2026-04-14T11:18:38.529Z"
+}

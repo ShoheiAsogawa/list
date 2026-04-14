@@ -1,0 +1,30 @@
+{
+  "name": "coreui/coreui-free-vue-admin-template",
+  "description": "Free Vue Admin & Dashboard Template Built for AI-Assisted Development",
+  "stars": 3401,
+  "url": "https://github.com/coreui/coreui-free-vue-admin-template",
+  "homepage": "https://coreui.io/product/free-vue-admin-template/",
+  "topics": [
+    "admin",
+    "admin-dashboard",
+    "admin-panel",
+    "admin-template",
+    "bootstrap",
+    "bootstrap-theme",
+    "bootstrap5",
+    "coreui",
+    "css",
+    "dashboard",
+    "dashboard-templates",
+    "scss",
+    "vue",
+    "vue-admin",
+    "vue-admin-dashboard",
+    "vue-admin-panel",
+    "vue-admin-template",
+    "vue3",
+    "vue3-admin"
+  ],
+  "language": "Vue",
+  "downloaded_at": "2026-04-14T11:16:54.029Z"
+}

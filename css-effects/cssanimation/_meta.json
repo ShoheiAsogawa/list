@@ -1,0 +1,27 @@
+{
+  "name": "yesiamrocks/cssanimation",
+  "description": "Unleash dynamic web experiences with {css}animation. A lightweight, zero-JavaScript CSS animation library for developers and UI ninjas. Get pre-built effects, total control, and fast, modern motion design.",
+  "stars": 312,
+  "url": "https://github.com/yesiamrocks/cssanimation",
+  "homepage": "https://yesiamrocks.github.io/cssanimation/",
+  "topics": [
+    "animation",
+    "animation-classes",
+    "css",
+    "css-animation-library",
+    "css-animations",
+    "css-effects",
+    "css-hover-animation",
+    "css3-animations",
+    "gsap",
+    "lightweight-css-animation",
+    "scroll-animations",
+    "text-animation",
+    "transition",
+    "ui-animation",
+    "web-animation",
+    "zero-javascript-animation"
+  ],
+  "language": "CSS",
+  "downloaded_at": "2026-04-14T11:19:47.837Z"
+}

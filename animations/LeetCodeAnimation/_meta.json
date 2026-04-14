@@ -1,0 +1,16 @@
+{
+  "name": "MisterBooo/LeetCodeAnimation",
+  "description": "Demonstrate all the questions on LeetCode in the form of animation.（用动画的形式呈现解LeetCode题目的思路）",
+  "stars": 76661,
+  "url": "https://github.com/MisterBooo/LeetCodeAnimation",
+  "homepage": "",
+  "topics": [
+    "animation",
+    "leetcode",
+    "leetcode-c",
+    "leetcode-java",
+    "leetcode-solutions"
+  ],
+  "language": "Java",
+  "downloaded_at": "2026-04-14T10:57:04.022Z"
+}

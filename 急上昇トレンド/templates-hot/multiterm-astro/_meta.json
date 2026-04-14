@@ -1,0 +1,22 @@
+{
+  "name": "stelcodes/multiterm-astro",
+  "description": "A coder-ready Astro blog theme with 60 of your favorite color schemes to choose from 🎨⚡️",
+  "stars": 374,
+  "forks": 66,
+  "url": "https://github.com/stelcodes/multiterm-astro",
+  "homepage": "https://multiterm.stelclementine.com/",
+  "topics": [
+    "astro",
+    "blog",
+    "shiki",
+    "template",
+    "theme",
+    "typescript",
+    "vscode"
+  ],
+  "language": "Astro",
+  "created_at": "2025-07-16T15:12:21Z",
+  "updated_at": "2026-04-13T14:26:32Z",
+  "quality_score": 163,
+  "downloaded_at": "2026-04-14T11:46:59.325Z"
+}

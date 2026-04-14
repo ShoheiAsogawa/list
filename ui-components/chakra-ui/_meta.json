@@ -1,0 +1,27 @@
+{
+  "name": "chakra-ui/chakra-ui",
+  "description": "Chakra UI is a component system for building SaaS products with speed ⚡️",
+  "stars": 40359,
+  "url": "https://github.com/chakra-ui/chakra-ui",
+  "homepage": "https://chakra-ui.com",
+  "topics": [
+    "a11y",
+    "accessible",
+    "ark-ui",
+    "chakra-ui",
+    "component",
+    "css-in-js",
+    "dark-mode",
+    "design-system",
+    "react",
+    "react-components",
+    "reactjs",
+    "styled",
+    "ui-components",
+    "ui-library",
+    "uikit",
+    "wai-aria"
+  ],
+  "language": "TypeScript",
+  "downloaded_at": "2026-04-14T10:50:56.071Z"
+}

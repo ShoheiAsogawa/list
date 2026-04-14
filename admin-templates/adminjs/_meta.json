@@ -1,0 +1,16 @@
+{
+  "name": "SoftwareBrothers/adminjs",
+  "description": "AdminJS is an admin panel for apps written in node.js",
+  "stars": 8922,
+  "url": "https://github.com/SoftwareBrothers/adminjs",
+  "homepage": "https://adminjs.co",
+  "topics": [
+    "admin",
+    "admin-dashboard",
+    "admin-panel",
+    "mongodb",
+    "nodejs"
+  ],
+  "language": "TypeScript",
+  "downloaded_at": "2026-04-14T11:16:34.332Z"
+}

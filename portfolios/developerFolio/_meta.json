@@ -1,0 +1,23 @@
+{
+  "name": "saadpasta/developerFolio",
+  "description": "🚀 Software Developer Portfolio Template that helps you showcase your work and skills as a software developer. (This is currently not being actively maintained)",
+  "stars": 6498,
+  "url": "https://github.com/saadpasta/developerFolio",
+  "homepage": "https://developerfolio.js.org/",
+  "topics": [
+    "developer-folio",
+    "developer-portfolio",
+    "hacktoberfest",
+    "portfolio",
+    "portfolio-site",
+    "portfolio-template",
+    "portfolio-website",
+    "portfolios",
+    "react",
+    "reactjs",
+    "reactjs-template",
+    "template"
+  ],
+  "language": "JavaScript",
+  "downloaded_at": "2026-04-14T11:18:33.500Z"
+}

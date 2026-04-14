@@ -1,0 +1,23 @@
+{
+  "name": "marmelab/react-admin",
+  "description": "A frontend Framework for single-page applications on top of REST/GraphQL APIs, using TypeScript, React and Material Design",
+  "stars": 26625,
+  "url": "https://github.com/marmelab/react-admin",
+  "homepage": "http://marmelab.com/react-admin",
+  "topics": [
+    "admin",
+    "admin-dashboard",
+    "admin-on-rest",
+    "admin-ui",
+    "frontend-framework",
+    "graphql",
+    "material-ui",
+    "react",
+    "react-admin",
+    "reactjs",
+    "rest",
+    "single-page-app"
+  ],
+  "language": "TypeScript",
+  "downloaded_at": "2026-04-14T11:11:17.891Z"
+}

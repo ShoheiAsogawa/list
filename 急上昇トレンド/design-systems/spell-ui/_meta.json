@@ -1,0 +1,23 @@
+{
+  "name": "xxtomm/spell-ui",
+  "description": "A large collection of high-quality React components that you can copy and paste into any project.",
+  "stars": 846,
+  "forks": 25,
+  "url": "https://github.com/xxtomm/spell-ui",
+  "homepage": "https://spell.sh",
+  "topics": [
+    "components",
+    "motion",
+    "nextjs",
+    "react",
+    "shadcn-ui",
+    "tailwindcss",
+    "typescript",
+    "ui"
+  ],
+  "language": "TypeScript",
+  "created_at": "2025-11-19T16:24:36Z",
+  "updated_at": "2026-04-14T11:27:09Z",
+  "quality_score": 185,
+  "downloaded_at": "2026-04-14T11:44:15.644Z"
+}

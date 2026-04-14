@@ -1,0 +1,31 @@
+{
+  "name": "DavidHDev/react-bits",
+  "description": "An open source collection of animated, interactive & fully customizable React components for building memorable websites.",
+  "stars": 38015,
+  "forks": 1699,
+  "url": "https://github.com/DavidHDev/react-bits",
+  "homepage": "https://reactbits.dev",
+  "topics": [
+    "3d",
+    "animations",
+    "component-library",
+    "components",
+    "components-library",
+    "components-react",
+    "css-animations",
+    "javascript",
+    "react",
+    "react-components",
+    "reactjs",
+    "tailwind",
+    "tailwindcss",
+    "ui-components",
+    "ui-library",
+    "web"
+  ],
+  "language": "JavaScript",
+  "created_at": "2024-08-06T06:54:54Z",
+  "updated_at": "2026-04-14T11:14:58Z",
+  "quality_score": 190,
+  "downloaded_at": "2026-04-14T11:44:07.830Z"
+}
